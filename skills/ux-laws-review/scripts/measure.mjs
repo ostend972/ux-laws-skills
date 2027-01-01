@@ -26,7 +26,7 @@ async function sheets(step, width, png, w, h) {
     const th = Math.min(tile, h - y);
     const cell = (f) => `<div style="width:${w * scale}px;height:${th * scale}px;overflow:hidden"><img src="${src}" style="display:block;width:${w * scale}px;margin-top:${-y * scale}px;filter:${f}"></div>`;
     await p.setViewportSize({ width: Math.round(w * scale * 3 + 24), height: Math.ceil(th * scale) });
-    await p.setContent(`<style>body{margin:0;display:flex;gap:12px;background:#c0c}</style><svg width="0" height="0" style="position:absolute"><filter id="n" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="discrete" tableValues="${t}"/><feFuncG type="discrete" tableValues="${t}"/><feFuncB type="discrete" tableValues="${t}"/></feComponentTransfer></filter></svg>${cell("none")}${cell(`blur(${8 * scale}px)`)}${cell("url(#n)")}`);
+    await p.setContent(`<style>body{margin:0;display:flex;gap:12px;background:#d9f42a}</style><svg width="0" height="0" style="position:absolute"><filter id="n" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="discrete" tableValues="${t}"/><feFuncG type="discrete" tableValues="${t}"/><feFuncB type="discrete" tableValues="${t}"/></feComponentTransfer></filter></svg>${cell("none")}${cell(`blur(${8 * scale}px)`)}${cell("url(#n)")}`);
     const pic = await p.screenshot(), key = pic.toString("base64");
     if (!seen.has(key)) { seen.add(key); names.push(save(`${step}-${width}-views-${n}.png`, pic)); }
   }

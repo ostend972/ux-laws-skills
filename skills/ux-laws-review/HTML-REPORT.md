@@ -1,6 +1,6 @@
 # Report Format
 
-You write the findings once, in `report.json`. `scripts/report.mjs` takes the pictures on the real page and draws `report.md` and `report.html`. Write for the user, in their language: "the refuse button", with the law's name only in `laws`.
+You write the findings once, in `report.json`. `scripts/report.mjs` (with `page.mjs` and `report.css` for the look) takes the pictures on the real page and draws `report.md` and `report.html`. Write for the user, in their language: "the refuse button", with the law's name only in `laws`.
 
 Adapted from `improve-codebase-architecture` ([MIT](./LICENSE)).
 

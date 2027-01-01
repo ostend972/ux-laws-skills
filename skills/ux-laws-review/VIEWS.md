@@ -4,7 +4,7 @@ Two filtered copies of a screenshot that show its visual weight. **Squint** blur
 
 They are instruments, with no verdict of their own. What you see in them is a **sign**: it becomes a failure once a law's test fails on it or a measurement confirms it.
 
-The measuring script makes them: each `<step>-<width>-views-<n>.png` in `evidence/` shows one stretch of the page three times, real, squint and notan from left to right. Purple bands separate them.
+The measuring script makes them: each `<step>-<width>-views-<n>.png` in `evidence/` shows one stretch of the page three times, real, squint and notan from left to right. Yellow bands separate them.
 
 ## Read them
 
