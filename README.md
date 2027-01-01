@@ -1,19 +1,17 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/glow.svg?title=UX+Laws+Skills&amp;subtitle=Teste+un+site+contre+13+lois+UX%2C+puis+corrige-le&amp;logo=lu:ScanEye&amp;theme=blue&amp;mode=dark"><img alt="UX Laws Skills : teste un site contre 13 lois UX, puis corrige-le" src="https://shieldcn.dev/header/glow.svg?title=UX+Laws+Skills&amp;subtitle=Teste+un+site+contre+13+lois+UX%2C+puis+corrige-le&amp;logo=lu:ScanEye&amp;theme=blue&amp;mode=light"></picture>
+  <img src="docs/images/hero.webp" alt="UX Laws Skills. Ton site, testé contre 13 lois UX. Puis corrigé." width="100%">
 </p>
 
 <p align="center">
-  <a href="#les-18-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/skills-18-blue.svg?logo=lu:Package&amp;mode=dark"><img alt="18 skills" src="https://shieldcn.dev/badge/skills-18-blue.svg?logo=lu:Package&amp;mode=light"></picture></a>
-  <a href="#les-13-lois"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/lois_UX-13-blue.svg?logo=lu:Scale&amp;mode=dark"><img alt="13 lois UX" src="https://shieldcn.dev/badge/lois_UX-13-blue.svg?logo=lu:Scale&amp;mode=light"></picture></a>
-  <a href="#les-cinq-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/agents_en_parall%C3%A8le-5-blue.svg?logo=lu:Bot&amp;mode=dark"><img alt="5 agents en parallèle" src="https://shieldcn.dev/badge/agents_en_parall%C3%A8le-5-blue.svg?logo=lu:Bot&amp;mode=light"></picture></a>
-  <a href="#le-rapport"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/rapport-HTML-blue.svg?logo=lu:FileText&amp;mode=dark"><img alt="Rapport HTML" src="https://shieldcn.dev/badge/rapport-HTML-blue.svg?logo=lu:FileText&amp;mode=light"></picture></a>
+  <a href="#les-18-skills"><img alt="18 skills" src="https://shieldcn.dev/badge/skills-18-gray.svg?logo=lu:Package&amp;size=md&amp;color=d9f42a&amp;valueColor=0a0a0b&amp;labelTextColor=0a0a0b&amp;logoColor=0a0a0b"></a>
+  <a href="#les-13-lois"><img alt="13 lois UX" src="https://shieldcn.dev/badge/lois_UX-13-gray.svg?logo=lu:Scale&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
+  <a href="#les-cinq-agents"><img alt="5 agents" src="https://shieldcn.dev/badge/agents-5-gray.svg?logo=lu:Bot&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
+  <a href="#le-rapport"><img alt="Rapport HTML" src="https://shieldcn.dev/badge/rapport-HTML-gray.svg?logo=lu:FileText&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
 </p>
 
 Ces skills donnent à un agent IA (Claude Code, Codex et d'autres) une méthode pour **relire l'interface d'un site**. L'agent ouvre le site dans un vrai navigateur, mesure ce qu'il voit et montre chaque défaut en avant/après. Ensuite, il écrit la spec et les tickets, puis il construit les corrections.
 
-![Rapport de review : 16 défauts classés par gravité, le parcours et le défaut à corriger en premier](docs/images/rapport.png)
-
-<p align="center"><sub>Extrait du rapport d'une page de test, avec des défauts placés exprès.</sub></p>
+<p align="center"><img src="docs/images/etapes.webp" alt="1. Régler le projet, une seule fois. 2. Tester : cinq agents, un rapport. 3. Choisir : c'est toi qui décides. 4. Corriger : les tickets, puis une nouvelle review." width="100%"></p>
 
 ## Démarrer
 
@@ -51,7 +49,13 @@ Il te demande d'abord ce qu'il doit analyser : tout le site, un parcours ou une 
 
 ## Comment ça marche
 
+<p align="center"><img src="docs/images/ordre.webp" alt="Un nuage de points en désordre devient un cube net" width="100%"></p>
+
+<details>
+<summary><b>Voir le schéma complet</b></summary>
+
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#0a0a0b","primaryTextColor":"#f4f4f2","primaryBorderColor":"#6b6b6b","lineColor":"#8a8a8a","edgeLabelBackground":"#0a0a0b"}}}%%
 flowchart TB
   A["/setup-ux-laws-review<br/>une fois par projet"] --> B["/ux-laws-review<br/>tout le site, un parcours ou une page"]
   B --> C["5 agents testent le site<br/>en parallèle"]
@@ -62,7 +66,13 @@ flowchart TB
   G --> H["/ux-implement-spec<br/>un agent par ticket"]
   H --> I["Nouvelle review"]
   I --> J["Tu décides de fusionner"]
+  classDef toi fill:#d9f42a,stroke:#d9f42a,color:#0a0a0b
+  class E,J toi
 ```
+
+En jaune-vert : les moments où tu décides.
+
+</details>
 
 Tu lances les trois commandes qui commencent par `/`. Les autres étapes s'enchaînent. L'agent s'arrête quand une décision t'appartient : le périmètre, les défauts à corriger, le découpage en tickets et la fusion.
 
@@ -81,6 +91,8 @@ Il propose une réponse quand il peut la trouver dans le code. Il écrit le rés
 
 ### Les cinq agents
 
+<p align="center"><img src="docs/images/agents.webp" alt="Cinq bustes : Choix, Mise en page, Actions, Parcours, Saisie et accès" width="100%"></p>
+
 Chaque agent part d'un contexte neuf et n'a que quelques lois à tester. Il regarde chaque étape et chaque état (vide, erreur, fin), en largeur téléphone et ordinateur.
 
 | Agent | Ce qu'il teste |
@@ -97,7 +109,7 @@ L'agent principal observe lui-même une deuxième fois les défauts les plus gra
 
 Chaque défaut a une image du site réel, la correction dessinée à côté, la mesure et les lois concernées.
 
-![Défaut 3 : le bouton de refus est un texte gris presque invisible. La correction montre deux boutons égaux.](docs/images/defaut.png)
+Par exemple, sur une page de test : « Le refus est caché ». Le bouton est un texte gris de 12 px, avec un contraste de 1,74:1. La correction montre deux boutons égaux.
 
 Les défauts sont classés selon le pire cas pour un utilisateur :
 
@@ -112,11 +124,13 @@ Les défauts sont classés selon le pire cas pour un utilisateur :
 
 Le rapport montre aussi chaque écran en trois vues. Le **squint** est flou : il montre ce qui ressort en premier. Le **notan** n'a que du noir, du gris et du blanc : il montre ce qui reste sans la couleur.
 
-![Écran réel, squint et notan côte à côte : le bouton de refus disparaît du notan](docs/images/vues.png)
+<p align="center"><img src="docs/images/vues.webp" alt="La même tête en trois vues : écran réel, squint flou, notan en noir, gris et blanc" width="100%"></p>
 
-Ici, « Continuer sans accepter » disparaît du notan. La mesure le confirme : contraste de 1,74:1, pour un minimum de 4,5:1. Ces vues aident à voir. Un défaut entre dans le rapport seulement si une loi ou une mesure le confirme.
+Ces vues aident à voir. Un défaut entre dans le rapport seulement si une loi ou une mesure le confirme.
 
 ## Les 13 lois
+
+<p align="center"><img src="docs/images/lois.webp" alt="Un doigt touche un grand bouton" width="100%"></p>
 
 Chaque loi est un skill séparé. Tu peux l'appeler seule, pendant que tu dessines un écran : `/fitts-law`, par exemple.
 
@@ -209,4 +223,4 @@ Si tu utilises un clone relié à ton dossier de skills, lance `git pull` dans c
 ## Crédits
 
 - Les cinq skills de la chaîne reprennent des parties de [mattpocock/skills](https://github.com/mattpocock/skills), sous licence MIT. Chaque dossier concerné contient la licence.
-- L'en-tête et les badges viennent de [shieldcn](https://shieldcn.dev).
+- Les badges viennent de [shieldcn](https://shieldcn.dev). Les illustrations sont faites avec [Higgsfield](https://higgsfield.ai).
