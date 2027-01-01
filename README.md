@@ -229,4 +229,3 @@ Si tu utilises un clone relié à ton dossier de skills, lance `git pull` dans c
 ## Crédits
 
 - Les cinq skills de la chaîne reprennent des parties de [mattpocock/skills](https://github.com/mattpocock/skills), sous licence MIT. Chaque dossier concerné contient la licence.
-- Les badges viennent de [shieldcn](https://shieldcn.dev). Les illustrations sont faites avec [Higgsfield](https://higgsfield.ai).
