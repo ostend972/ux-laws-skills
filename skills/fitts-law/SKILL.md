@@ -14,6 +14,8 @@ Time to hit a target grows with its distance and shrinks with its size. Design f
 
 **Test**, done when it passes on every screen of the flow: measured on the rendered page in CSS px, by the smaller side: touch hit areas are at least 44 × 44. Every other target is at least 24 × 24, or a 24 px circle centred on it meets no other target and no other small target's circle. Links inside a sentence are exempt. Separate touch buttons sit at least 8 px apart; full-width rows, tabs, segments and calendar days may touch. No destructive action is the immediate neighbour of a frequent one.
 
+For each target that fails, name the bar it misses. The **norm** is 24 px or its circle (WCAG 2.2 AA), on touch too. **Comfort** is 44 px and the 8 px gap on touch: a target that misses comfort alone is a refinement.
+
 **Traps**
 
 - Measure the clickable element; the icon inside it is often smaller or larger.

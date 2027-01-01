@@ -119,8 +119,11 @@ Faults are ranked by the worst case for a user:
 | --- | --- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Blocks_or_misleads-red.svg?mode=dark"><img alt="Blocks or misleads" src="https://shieldcn.dev/badge/Blocks_or_misleads-red.svg?mode=light"></picture> | The task is impossible, the user is misled, or they cannot tell whether it is done |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Loses_work-orange.svg?mode=dark"><img alt="Loses work" src="https://shieldcn.dev/badge/Loses_work-orange.svg?mode=light"></picture> | What the user typed is lost or damaged |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Slows_down-blue.svg?mode=dark"><img alt="Slows down" src="https://shieldcn.dev/badge/Slows_down-blue.svg?mode=light"></picture> | The task takes longer |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Slows_down-blue.svg?mode=dark"><img alt="Slows down" src="https://shieldcn.dev/badge/Slows_down-blue.svg?mode=light"></picture> | The main task takes longer |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Slows_the_rest-teal.svg?mode=dark"><img alt="Slows the rest" src="https://shieldcn.dev/badge/Slows_the_rest-teal.svg?mode=light"></picture> | Something beside the main task takes longer |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Polish-grey.svg?mode=dark"><img alt="Polish" src="https://shieldcn.dev/badge/Polish-grey.svg?mode=light"></picture> | Only trust or finish is affected |
+
+The report suggests a **first batch** of about five faults. When several fixes are possible, it shows them and you choose.
 
 ### Squint and notan
 
@@ -207,7 +210,7 @@ Yes. The review then stops at the report, with no spec or tickets.
 <details>
 <summary><b>How much does a review cost?</b></summary>
 
-Five agents use a lot. The test on a small page with four screens used about 640,000 tokens. To spend less, choose one page or one flow.
+Five agents use a lot. The test on a small page with four screens used about 640,000 tokens. On a rich real home page, the review took about 90 minutes and wrote about 750,000 tokens, before the limits on screenshots and drawings existed. The agent tells you the size before it starts. To spend less, choose one page or one flow.
 
 </details>
 
@@ -227,7 +230,7 @@ If you use a clone linked to your skills folder, run `git pull` in that clone.
 <p align="center"><img src="docs/images/limites.webp" alt="A group of real users" width="100%"></p>
 
 - The laws find likely faults. They do not replace a test with real users.
-- The chain was tested on a sample page, up to the tickets. `/ux-implement-spec` has not been tested on a project yet.
+- The chain was tested on a sample page, up to the tickets. The review was also tested on a real home page. `/ux-implement-spec` has not been tested on a project yet.
 - On a single page, the laws that need several steps are marked "not in play". Choose a flow to check them.
 
 ## Credits

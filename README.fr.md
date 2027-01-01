@@ -119,8 +119,11 @@ Les défauts sont classés selon le pire cas pour un utilisateur :
 | --- | --- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Bloque_ou_trompe-red.svg?mode=dark"><img alt="Bloque ou trompe" src="https://shieldcn.dev/badge/Bloque_ou_trompe-red.svg?mode=light"></picture> | La tâche est impossible, l'utilisateur est trompé, ou il ne sait pas si c'est fait |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Perd_le_travail-orange.svg?mode=dark"><img alt="Perd le travail" src="https://shieldcn.dev/badge/Perd_le_travail-orange.svg?mode=light"></picture> | La saisie est perdue ou abîmée |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Ralentit-blue.svg?mode=dark"><img alt="Ralentit" src="https://shieldcn.dev/badge/Ralentit-blue.svg?mode=light"></picture> | La tâche prend plus de temps |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Ralentit-blue.svg?mode=dark"><img alt="Ralentit" src="https://shieldcn.dev/badge/Ralentit-blue.svg?mode=light"></picture> | La tâche principale prend plus de temps |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Ralentit_le_reste-teal.svg?mode=dark"><img alt="Ralentit le reste" src="https://shieldcn.dev/badge/Ralentit_le_reste-teal.svg?mode=light"></picture> | Une action à côté de la tâche principale prend plus de temps |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Finition-grey.svg?mode=dark"><img alt="Finition" src="https://shieldcn.dev/badge/Finition-grey.svg?mode=light"></picture> | Seule la confiance ou la finition est touchée |
+
+Le rapport propose un **premier lot** d'environ cinq défauts. Quand plusieurs corrections sont possibles, il les montre et tu choisis.
 
 ### Squint et notan
 
@@ -205,7 +208,7 @@ Oui. La review s'arrête alors au rapport, sans spec ni tickets.
 <details>
 <summary><b>Combien coûte une review ?</b></summary>
 
-Cinq agents consomment beaucoup. Le test sur une petite page de quatre écrans a utilisé environ 640 000 tokens. Pour dépenser moins, choisis une page ou un parcours.
+Cinq agents consomment beaucoup. Le test sur une petite page de quatre écrans a utilisé environ 640 000 tokens. Sur une vraie page d'accueil bien remplie, la review a pris environ 90 minutes et a écrit environ 750 000 tokens, avant les limites sur les captures et les dessins. L'agent t'annonce la taille avant de commencer. Pour dépenser moins, choisis une page ou un parcours.
 
 </details>
 
@@ -225,7 +228,7 @@ Si tu utilises un clone relié à ton dossier de skills, lance `git pull` dans c
 <p align="center"><img src="docs/images/limites.webp" alt="Un groupe de vrais utilisateurs" width="100%"></p>
 
 - Les lois trouvent des défauts probables. Elles ne remplacent pas un test avec de vrais utilisateurs.
-- La chaîne a été testée sur une page d'exemple, jusqu'aux tickets. `/ux-implement-spec` n'a pas encore été testé sur un projet.
+- La chaîne a été testée sur une page d'exemple, jusqu'aux tickets. La review a aussi été testée sur une vraie page d'accueil. `/ux-implement-spec` n'a pas encore été testé sur un projet.
 - Sur une page seule, les lois qui demandent plusieurs étapes sont notées « pas en jeu ». Choisis un parcours pour les vérifier.
 
 ## Crédits
