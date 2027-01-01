@@ -2,6 +2,8 @@
   <img src="docs/images/hero.webp" alt="UX Laws Skills. Ton site, testé contre 13 lois UX. Puis corrigé." width="100%">
 </p>
 
+<p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <a href="#les-18-skills"><img alt="18 skills" src="https://shieldcn.dev/badge/skills-18-gray.svg?logo=lu:Package&amp;size=md&amp;color=d9f42a&amp;valueColor=0a0a0b&amp;labelTextColor=0a0a0b&amp;logoColor=0a0a0b"></a>
   <a href="#les-13-lois"><img alt="13 lois UX" src="https://shieldcn.dev/badge/lois_UX-13-gray.svg?logo=lu:Scale&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
