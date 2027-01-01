@@ -1,233 +1,235 @@
 <p align="center">
-  <img src="docs/images/hero.webp" alt="UX Laws Skills. Ton site, testé contre 13 lois UX. Puis corrigé." width="100%">
+  <img src="docs/images/en/hero.webp" alt="UX Laws Skills. Your site, tested against 13 UX laws. Then fixed." width="100%">
 </p>
 
-<p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
 <p align="center">
-  <a href="#les-18-skills"><img alt="18 skills" src="https://shieldcn.dev/badge/skills-18-gray.svg?logo=lu:Package&amp;size=md&amp;color=d9f42a&amp;valueColor=0a0a0b&amp;labelTextColor=0a0a0b&amp;logoColor=0a0a0b"></a>
-  <a href="#les-13-lois"><img alt="13 lois UX" src="https://shieldcn.dev/badge/lois_UX-13-gray.svg?logo=lu:Scale&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
-  <a href="#les-cinq-agents"><img alt="5 agents" src="https://shieldcn.dev/badge/agents-5-gray.svg?logo=lu:Bot&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
-  <a href="#le-rapport"><img alt="Rapport HTML" src="https://shieldcn.dev/badge/rapport-HTML-gray.svg?logo=lu:FileText&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
+  <a href="#the-18-skills"><img alt="18 skills" src="https://shieldcn.dev/badge/skills-18-gray.svg?logo=lu:Package&amp;size=md&amp;color=d9f42a&amp;valueColor=0a0a0b&amp;labelTextColor=0a0a0b&amp;logoColor=0a0a0b"></a>
+  <a href="#the-13-laws"><img alt="13 UX laws" src="https://shieldcn.dev/badge/UX_laws-13-gray.svg?logo=lu:Scale&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
+  <a href="#the-five-agents"><img alt="5 agents" src="https://shieldcn.dev/badge/agents-5-gray.svg?logo=lu:Bot&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
+  <a href="#the-report"><img alt="HTML report" src="https://shieldcn.dev/badge/report-HTML-gray.svg?logo=lu:FileText&amp;size=md&amp;color=0a0a0b&amp;valueColor=ffffff&amp;labelTextColor=ffffff&amp;logoColor=d9f42a"></a>
 </p>
 
-Ces skills donnent à un agent IA (Claude Code, Codex et d'autres) une méthode pour **relire l'interface d'un site**. L'agent ouvre le site dans un vrai navigateur, mesure ce qu'il voit et montre chaque défaut en avant/après. Ensuite, il écrit la spec et les tickets, puis il construit les corrections.
+These skills give an AI agent (Claude Code, Codex and others) a method to **review the interface of a site**. The agent opens the site in a real browser, measures what it sees and shows each fault as a before/after. Then it writes the spec and the tickets, and builds the fixes.
 
-<p align="center"><img src="docs/images/etapes.webp" alt="1. Régler le projet, une seule fois. 2. Tester : cinq agents, un rapport. 3. Choisir : c'est toi qui décides. 4. Corriger : les tickets, puis une nouvelle review." width="100%"></p>
+<p align="center"><img src="docs/images/en/etapes.webp" alt="1. Set up, once per project. 2. Test: five agents, one report. 3. Choose: you make the call. 4. Fix: the tickets, then a new review." width="100%"></p>
 
-## Démarrer
+## Get started
 
-**1. Installe les skills.** Le dépôt est privé : ta machine doit avoir accès à GitHub.
+**1. Install the skills.** The repository is private: your machine needs access to it on GitHub.
 
 ```bash
 npx skills@latest add ostend972/ux-laws-skills -g
 ```
 
-**2. Prépare ton projet.** Une seule fois par projet, dans ton agent :
+**2. Set up your project.** Once per project, in your agent:
 
 ```text
 /setup-ux-laws-review
 ```
 
-**3. Lance la review.**
+**3. Run the review.**
 
 ```text
 /ux-laws-review
 ```
 
-Il te demande d'abord ce qu'il doit analyser : tout le site, un parcours ou une page. Pour éviter la question, dis-le tout de suite : `/ux-laws-review la page de paiement`.
+It first asks what to review: the whole site, one flow or one page. To skip the question, say it up front: `/ux-laws-review the checkout page`.
 
 <details>
-<summary><b>Ce qu'il faut sur la machine</b></summary>
+<summary><b>What your machine needs</b></summary>
 
-| Outil | Utilité | Obligatoire |
+| Tool | Purpose | Required |
 | --- | --- | --- |
-| Un navigateur que l'agent pilote, par exemple avec [`@playwright/cli`](https://www.npmjs.com/package/@playwright/cli) | Ouvrir le site et mesurer | Oui |
-| [`gh`](https://cli.github.com) ou [`glab`](https://gitlab.com/gitlab-org/cli), connecté | Publier les tickets sur GitHub ou GitLab | Non : les tickets peuvent être des fichiers locaux |
-| `tdd` et `code-review`, de [mattpocock/skills](https://github.com/mattpocock/skills) | Construire les corrections avec `/ux-implement-spec` | Pour cette étape |
-| `grilling`, du même dépôt | Discuter un défaut avant de décider | Non |
+| A browser the agent can drive, for example with [`@playwright/cli`](https://www.npmjs.com/package/@playwright/cli) | Open the site and measure | Yes |
+| [`gh`](https://cli.github.com) or [`glab`](https://gitlab.com/gitlab-org/cli), signed in | Publish the tickets to GitHub or GitLab | No: tickets can be local files |
+| `tdd` and `code-review`, from [mattpocock/skills](https://github.com/mattpocock/skills) | Build the fixes with `/ux-implement-spec` | For that step |
+| `grilling`, from the same repository | Talk a fault through before you decide | No |
 
 </details>
 
-## Comment ça marche
+## How it works
 
-<p align="center"><img src="docs/images/ordre.webp" alt="Un nuage de points en désordre devient un cube net" width="100%"></p>
+<p align="center"><img src="docs/images/ordre.webp" alt="A messy cloud of points becomes a clean cube" width="100%"></p>
 
 <details>
-<summary><b>Voir le schéma complet</b></summary>
+<summary><b>See the full diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#0a0a0b","primaryTextColor":"#f4f4f2","primaryBorderColor":"#6b6b6b","lineColor":"#8a8a8a","edgeLabelBackground":"#0a0a0b"}}}%%
 flowchart TB
-  A["/setup-ux-laws-review<br/>une fois par projet"] --> B["/ux-laws-review<br/>tout le site, un parcours ou une page"]
-  B --> C["5 agents testent le site<br/>en parallèle"]
-  C --> D["Rapport HTML<br/>avec avant/après"]
-  D --> E{"Tu choisis<br/>quoi corriger"}
-  E -->|garder| F["Exception acceptée<br/>avec sa raison"]
-  E -->|corriger| G["ux-to-spec<br/>puis ux-to-tickets"]
-  G --> H["/ux-implement-spec<br/>un agent par ticket"]
-  H --> I["Nouvelle review"]
-  I --> J["Tu décides de fusionner"]
-  classDef toi fill:#d9f42a,stroke:#d9f42a,color:#0a0a0b
-  class E,J toi
+  A["/setup-ux-laws-review<br/>once per project"] --> B["/ux-laws-review<br/>whole site, one flow or one page"]
+  B --> C["5 agents test the site<br/>in parallel"]
+  C --> D["HTML report<br/>with before/after"]
+  D --> E{"You choose<br/>what to fix"}
+  E -->|keep| F["Accepted exception<br/>with its reason"]
+  E -->|fix| G["ux-to-spec<br/>then ux-to-tickets"]
+  G --> H["/ux-implement-spec<br/>one agent per ticket"]
+  H --> I["New review"]
+  I --> J["You decide to merge"]
+  classDef you fill:#d9f42a,stroke:#d9f42a,color:#0a0a0b
+  class E,J you
 ```
 
-En jaune-vert : les moments où tu décides.
+In yellow-green: the moments where you decide.
 
 </details>
 
-Tu lances les trois commandes qui commencent par `/`. Les autres étapes s'enchaînent. L'agent s'arrête quand une décision t'appartient : le périmètre, les défauts à corriger, le découpage en tickets et la fusion.
+You run the three commands that start with `/`. The other steps follow on their own. The agent stops when a decision is yours: the scope, the faults to fix, the split into tickets and the merge.
 
-La review **ne modifie pas ton code**. Seul `/ux-implement-spec` le modifie, sur une branche à part.
+The review **does not change your code**. Only `/ux-implement-spec` changes it, on a separate branch.
 
-### Ce que demande le setup
+### What the setup asks
 
-1. Où vont les tickets : GitHub, GitLab, des fichiers locaux ou un autre outil.
-2. Les étiquettes de tri à utiliser.
-3. Les parcours importants du site, et la tâche de chacun.
-4. Les utilisateurs et leurs appareils.
-5. Ce qu'il ne faut jamais toucher, comme un vrai paiement ou un vrai e-mail.
-6. Les produits que tes utilisateurs connaissent déjà.
+1. Where the tickets go: GitHub, GitLab, local files or another tool.
+2. Which triage labels to use.
+3. The important flows of the site, and the task of each one.
+4. The users and their devices.
+5. What must never be touched, such as a real payment or a real email.
+6. The products your users already know.
 
-Il propose une réponse quand il peut la trouver dans le code. Il écrit le résultat dans `docs/agents/`, que tu peux modifier à la main.
+It suggests an answer when it can find one in the code. It writes the result in `docs/agents/`, which you can edit by hand.
 
-### Les cinq agents
+### The five agents
 
-<p align="center"><img src="docs/images/agents.webp" alt="Cinq bustes : Choix, Mise en page, Actions, Parcours, Saisie et accès" width="100%"></p>
+<p align="center"><img src="docs/images/en/agents.webp" alt="Five busts: Choices, Layout, Actions, Journey, Input and access" width="100%"></p>
 
-Chaque agent part d'un contexte neuf et n'a que quelques lois à tester. Il regarde chaque étape et chaque état (vide, erreur, fin), en largeur téléphone et ordinateur.
+Each agent starts with a fresh context and has only a few laws to test. It looks at every step and every state (empty, error, end), at phone and desktop width.
 
-| Agent | Ce qu'il teste |
+| Agent | What it tests |
 | --- | --- |
-| **Choix** | Hick, Miller, Tesler |
-| **Mise en page** | Regroupement, Von Restorff, esthétique, position, et les vues squint et notan |
+| **Choices** | Hick, Miller, Tesler |
+| **Layout** | Grouping, Von Restorff, aesthetics, position, and the squint and notan views |
 | **Actions** | Fitts, Doherty |
-| **Parcours** | Jakob, progression vers le but, fin du parcours |
-| **Saisie et accès** | Postel, et l'accessibilité |
+| **Journey** | Jakob, progress toward the goal, end of the flow |
+| **Input and access** | Postel, and accessibility |
 
-L'agent principal observe lui-même une deuxième fois les défauts les plus graves. Il retire ceux qu'il ne retrouve pas.
+The main agent observes the most serious faults a second time itself. It removes those it cannot reproduce.
 
-## Le rapport
+## The report
 
-Chaque défaut a une image du site réel, la correction dessinée à côté, la mesure et les lois concernées.
+Each fault has an image of the real site, the fix drawn next to it, the measurement and the laws involved.
 
-Par exemple, sur une page de test : « Le refus est caché ». Le bouton est un texte gris de 12 px, avec un contraste de 1,74:1. La correction montre deux boutons égaux.
+For example, on a test page: "The refusal is hidden". The button is grey 12 px text, with a contrast of 1.74:1. The fix shows two equal buttons.
 
-Les défauts sont classés selon le pire cas pour un utilisateur :
+Faults are ranked by the worst case for a user:
 
-| Niveau | Ce que cela veut dire |
+| Level | What it means |
 | --- | --- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Bloque_ou_trompe-red.svg?mode=dark"><img alt="Bloque ou trompe" src="https://shieldcn.dev/badge/Bloque_ou_trompe-red.svg?mode=light"></picture> | La tâche est impossible, l'utilisateur est trompé, ou il ne sait pas si c'est fait |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Perd_le_travail-orange.svg?mode=dark"><img alt="Perd le travail" src="https://shieldcn.dev/badge/Perd_le_travail-orange.svg?mode=light"></picture> | La saisie est perdue ou abîmée |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Ralentit-blue.svg?mode=dark"><img alt="Ralentit" src="https://shieldcn.dev/badge/Ralentit-blue.svg?mode=light"></picture> | La tâche prend plus de temps |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Finition-grey.svg?mode=dark"><img alt="Finition" src="https://shieldcn.dev/badge/Finition-grey.svg?mode=light"></picture> | Seule la confiance ou la finition est touchée |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Blocks_or_misleads-red.svg?mode=dark"><img alt="Blocks or misleads" src="https://shieldcn.dev/badge/Blocks_or_misleads-red.svg?mode=light"></picture> | The task is impossible, the user is misled, or they cannot tell whether it is done |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Loses_work-orange.svg?mode=dark"><img alt="Loses work" src="https://shieldcn.dev/badge/Loses_work-orange.svg?mode=light"></picture> | What the user typed is lost or damaged |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Slows_down-blue.svg?mode=dark"><img alt="Slows down" src="https://shieldcn.dev/badge/Slows_down-blue.svg?mode=light"></picture> | The task takes longer |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Polish-grey.svg?mode=dark"><img alt="Polish" src="https://shieldcn.dev/badge/Polish-grey.svg?mode=light"></picture> | Only trust or finish is affected |
 
-### Squint et notan
+### Squint and notan
 
-Le rapport montre aussi chaque écran en trois vues. Le **squint** est flou : il montre ce qui ressort en premier. Le **notan** n'a que du noir, du gris et du blanc : il montre ce qui reste sans la couleur.
+The report also shows each screen in three views. The **squint** is blurred: it shows what stands out first. The **notan** has only black, grey and white: it shows what remains without colour.
 
-<p align="center"><img src="docs/images/vues.webp" alt="La même tête en trois vues : écran réel, squint flou, notan en noir, gris et blanc" width="100%"></p>
+<p align="center"><img src="docs/images/en/vues.webp" alt="The same head in three views: real screen, blurred squint, notan in black, grey and white" width="100%"></p>
 
-Ces vues aident à voir. Un défaut entre dans le rapport seulement si une loi ou une mesure le confirme.
+These views help you see. A fault enters the report only if a law or a measurement confirms it.
 
-## Les 13 lois
+## The 13 laws
 
-<p align="center"><img src="docs/images/lois.webp" alt="Un doigt touche un grand bouton" width="100%"></p>
+<p align="center"><img src="docs/images/lois.webp" alt="A finger touches a large button" width="100%"></p>
 
-Chaque loi est un skill séparé. Tu peux l'appeler seule, pendant que tu dessines un écran : `/fitts-law`, par exemple.
-
-<p align="center">
-  <a href="skills/hicks-law/SKILL.md"><img src="docs/images/loi-hicks.webp" alt="hicks-law : Une seule action principale par écran ?" width="49%"></a>
-  <a href="skills/millers-law/SKILL.md"><img src="docs/images/loi-millers.webp" alt="millers-law : Faut-il retenir quelque chose d’une étape à l’autre ?" width="49%"></a>
-  <a href="skills/teslers-law/SKILL.md"><img src="docs/images/loi-teslers.webp" alt="teslers-law : Le système peut-il faire ce travail à sa place ?" width="49%"></a>
-  <a href="skills/grouping/SKILL.md"><img src="docs/images/loi-grouping.webp" alt="grouping : Voit-on tout de suite ce qui va ensemble ?" width="49%"></a>
-  <a href="skills/von-restorff/SKILL.md"><img src="docs/images/loi-restorff.webp" alt="von-restorff : Est-ce le bon élément qui ressort ?" width="49%"></a>
-  <a href="skills/aesthetic-usability/SKILL.md"><img src="docs/images/loi-aesthetic.webp" alt="aesthetic-usability : Espaces, tailles et couleurs suivent-ils une règle ?" width="49%"></a>
-  <a href="skills/serial-position/SKILL.md"><img src="docs/images/loi-serial.webp" alt="serial-position : L’élément utile est-il premier ou dernier ?" width="49%"></a>
-  <a href="skills/fitts-law/SKILL.md"><img src="docs/images/loi-fitts.webp" alt="fitts-law : Les zones à toucher sont-elles assez grandes ?" width="49%"></a>
-  <a href="skills/doherty-threshold/SKILL.md"><img src="docs/images/loi-doherty.webp" alt="doherty-threshold : Chaque action répond-elle tout de suite ?" width="49%"></a>
-  <a href="skills/jakobs-law/SKILL.md"><img src="docs/images/loi-jakobs.webp" alt="jakobs-law : Le site marche-t-il comme ceux qu’on connaît ?" width="49%"></a>
-  <a href="skills/goal-gradient/SKILL.md"><img src="docs/images/loi-goal.webp" alt="goal-gradient : Voit-on ce qui est fait et ce qui reste ?" width="49%"></a>
-  <a href="skills/peak-end-rule/SKILL.md"><img src="docs/images/loi-peak.webp" alt="peak-end-rule : La fin confirme-t-elle le résultat ?" width="49%"></a>
-  <a href="skills/postels-law/SKILL.md"><img src="docs/images/loi-postels.webp" alt="postels-law : Le champ accepte-t-il les façons normales d’écrire ?" width="49%"></a>
-  <a href="skills/ux-laws-review/ACCESS.md"><img src="docs/images/loi-acces.webp" alt="accessibilité : Le clavier, le contraste et les petits écrans marchent-ils ?" width="49%"></a>
-</p>
-
-Chaque skill contient des règles, un **test** à passer et les pièges connus. Un fichier `EVIDENCE.md` donne les sources et dit quand la preuve est faible.
-
-L'accessibilité n'est pas une loi, mais la review la teste toujours, avec [sa propre liste](skills/ux-laws-review/ACCESS.md). Clique sur une carte pour lire le skill.
-
-## Les 18 skills
-
-Aux 13 lois s'ajoutent les cinq skills de la chaîne :
-
-<p align="center"><a href="skills/ux-laws-review/SKILL.md"><img src="docs/images/skill-review.webp" alt="ux-laws-review : teste le site et fait le rapport. C’est le skill principal." width="100%"></a></p>
+Each law is a separate skill. You can call one on its own while you design a screen: `/fitts-law`, for example.
 
 <p align="center">
-  <a href="skills/setup-ux-laws-review/SKILL.md"><img src="docs/images/skill-setup.webp" alt="setup-ux-laws-review : Règle le projet. Tu le lances une fois." width="49%"></a>
-  <a href="skills/ux-to-spec/SKILL.md"><img src="docs/images/skill-spec.webp" alt="ux-to-spec : L’agent écrit la spec des défauts à corriger." width="49%"></a>
-  <a href="skills/ux-to-tickets/SKILL.md"><img src="docs/images/skill-tickets.webp" alt="ux-to-tickets : L’agent découpe la spec en tickets, avec ton accord." width="49%"></a>
-  <a href="skills/ux-implement-spec/SKILL.md"><img src="docs/images/skill-implement.webp" alt="ux-implement-spec : Construit les tickets, puis relance la review. Tu le lances." width="49%"></a>
+  <a href="skills/hicks-law/SKILL.md"><img src="docs/images/en/loi-hicks.webp" alt="hicks-law: Is there only one main action per screen?" width="49%"></a>
+  <a href="skills/millers-law/SKILL.md"><img src="docs/images/en/loi-millers.webp" alt="millers-law: Must users remember something from one step to the next?" width="49%"></a>
+  <a href="skills/teslers-law/SKILL.md"><img src="docs/images/en/loi-teslers.webp" alt="teslers-law: Can the system do this work for the user?" width="49%"></a>
+  <a href="skills/grouping/SKILL.md"><img src="docs/images/en/loi-grouping.webp" alt="grouping: Is it clear at once what belongs together?" width="49%"></a>
+  <a href="skills/von-restorff/SKILL.md"><img src="docs/images/en/loi-restorff.webp" alt="von-restorff: Is the right element the one that stands out?" width="49%"></a>
+  <a href="skills/aesthetic-usability/SKILL.md"><img src="docs/images/en/loi-aesthetic.webp" alt="aesthetic-usability: Do spacing, sizes and colours follow a rule?" width="49%"></a>
+  <a href="skills/serial-position/SKILL.md"><img src="docs/images/en/loi-serial.webp" alt="serial-position: Is the useful item first or last?" width="49%"></a>
+  <a href="skills/fitts-law/SKILL.md"><img src="docs/images/en/loi-fitts.webp" alt="fitts-law: Are the touch targets large enough?" width="49%"></a>
+  <a href="skills/doherty-threshold/SKILL.md"><img src="docs/images/en/loi-doherty.webp" alt="doherty-threshold: Does every action respond at once?" width="49%"></a>
+  <a href="skills/jakobs-law/SKILL.md"><img src="docs/images/en/loi-jakobs.webp" alt="jakobs-law: Does the site work like the ones people know?" width="49%"></a>
+  <a href="skills/goal-gradient/SKILL.md"><img src="docs/images/en/loi-goal.webp" alt="goal-gradient: Can users see what is done and what is left?" width="49%"></a>
+  <a href="skills/peak-end-rule/SKILL.md"><img src="docs/images/en/loi-peak.webp" alt="peak-end-rule: Does the ending confirm the result?" width="49%"></a>
+  <a href="skills/postels-law/SKILL.md"><img src="docs/images/en/loi-postels.webp" alt="postels-law: Does the field accept the normal ways to type?" width="49%"></a>
+  <a href="skills/ux-laws-review/ACCESS.md"><img src="docs/images/en/loi-acces.webp" alt="accessibility: Do the keyboard, contrast and small screens work?" width="49%"></a>
 </p>
 
-## Questions fréquentes
+Each skill contains rules, a **test** to pass and the known traps. An `EVIDENCE.md` file gives the sources and says when the evidence is weak.
 
-<p align="center"><img src="docs/images/faq.webp" alt="Une personne et un robot se parlent" width="100%"></p>
+Accessibility is not a law, but the review always tests it, with [its own list](skills/ux-laws-review/ACCESS.md). Click a card to read the skill.
+
+## The 18 skills
+
+The five skills of the chain complete the 13 laws:
+
+<p align="center">
+  <a href="skills/ux-laws-review/SKILL.md"><img src="docs/images/en/skill-review.webp" alt="ux-laws-review: Tests the site and writes the report. The main skill." width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="skills/setup-ux-laws-review/SKILL.md"><img src="docs/images/en/skill-setup.webp" alt="setup-ux-laws-review: Sets up the project. You run it once." width="49%"></a>
+  <a href="skills/ux-to-spec/SKILL.md"><img src="docs/images/en/skill-spec.webp" alt="ux-to-spec: The agent writes the spec for the faults to fix." width="49%"></a>
+  <a href="skills/ux-to-tickets/SKILL.md"><img src="docs/images/en/skill-tickets.webp" alt="ux-to-tickets: The agent splits the spec into tickets, with your approval." width="49%"></a>
+  <a href="skills/ux-implement-spec/SKILL.md"><img src="docs/images/en/skill-implement.webp" alt="ux-implement-spec: Builds the tickets, then runs the review again. You run it." width="49%"></a>
+</p>
+
+## FAQ
+
+<p align="center"><img src="docs/images/faq.webp" alt="A person and a robot talk to each other" width="100%"></p>
 
 <details>
-<summary><b>Où sont les fichiers de la review ?</b></summary>
+<summary><b>Where are the review files?</b></summary>
 
-Dans ton projet, sous `.scratch/ux-review/<date>-<périmètre>/` : `report.html` pour toi, `report.md` pour la spec, les notes de chaque agent et les captures d'écran.
+In your project, under `.scratch/ux-review/<date>-<scope>/`: `report.html` for you, `report.md` for the spec, the notes of each agent and the screenshots.
 
 </details>
 
 <details>
-<summary><b>Je ne suis pas d'accord avec un défaut. Que faire ?</b></summary>
+<summary><b>I disagree with a fault. What do I do?</b></summary>
 
-Dis que tu le gardes, et pourquoi. L'agent l'ajoute aux **exceptions acceptées** dans `docs/agents/ux-review.md`, et la prochaine review ne le compte plus comme un échec. Un défaut qui trompe l'utilisateur ou bloque l'accès reste visible, avec la mention « gardé ».
-
-</details>
-
-<details>
-<summary><b>Et s'il manque une information, comme un prix ?</b></summary>
-
-L'agent ne l'invente pas. Il laisse la place vide, la note dans « To confirm » et te la demande. Le ticket attend ta réponse avec l'étiquette `needs-info`.
+Say that you keep it, and why. The agent adds it to the **accepted exceptions** in `docs/agents/ux-review.md`, and the next review no longer counts it as a failure. A fault that misleads the user or blocks access stays visible, marked as kept.
 
 </details>
 
 <details>
-<summary><b>Puis-je tester un site dont je n'ai pas le code ?</b></summary>
+<summary><b>What if a piece of information is missing, such as a price?</b></summary>
 
-Oui. La review s'arrête alors au rapport, sans spec ni tickets.
-
-</details>
-
-<details>
-<summary><b>Combien coûte une review ?</b></summary>
-
-Cinq agents consomment beaucoup. Le test sur une petite page de quatre écrans a utilisé environ 640 000 tokens. Pour dépenser moins, choisis une page ou un parcours.
+The agent does not invent it. It leaves the space empty, notes it under "To confirm" and asks you. The ticket waits for your answer with the `needs-info` label.
 
 </details>
 
 <details>
-<summary><b>Comment mettre à jour les skills ?</b></summary>
+<summary><b>Can I test a site when I do not have its code?</b></summary>
+
+Yes. The review then stops at the report, with no spec or tickets.
+
+</details>
+
+<details>
+<summary><b>How much does a review cost?</b></summary>
+
+Five agents use a lot. The test on a small page with four screens used about 640,000 tokens. To spend less, choose one page or one flow.
+
+</details>
+
+<details>
+<summary><b>How do I update the skills?</b></summary>
 
 ```bash
 npx skills@latest update -g
 ```
 
-Si tu utilises un clone relié à ton dossier de skills, lance `git pull` dans ce clone.
+If you use a clone linked to your skills folder, run `git pull` in that clone.
 
 </details>
 
-## Limites
+## Limits
 
-<p align="center"><img src="docs/images/limites.webp" alt="Un groupe de vrais utilisateurs" width="100%"></p>
+<p align="center"><img src="docs/images/limites.webp" alt="A group of real users" width="100%"></p>
 
-- Les lois trouvent des défauts probables. Elles ne remplacent pas un test avec de vrais utilisateurs.
-- La chaîne a été testée sur une page d'exemple, jusqu'aux tickets. `/ux-implement-spec` n'a pas encore été testé sur un projet.
-- Sur une page seule, les lois qui demandent plusieurs étapes sont notées « pas en jeu ». Choisis un parcours pour les vérifier.
+- The laws find likely faults. They do not replace a test with real users.
+- The chain was tested on a sample page, up to the tickets. `/ux-implement-spec` has not been tested on a project yet.
+- On a single page, the laws that need several steps are marked "not in play". Choose a flow to check them.
 
-## Crédits
+## Credits
 
-- Les cinq skills de la chaîne reprennent des parties de [mattpocock/skills](https://github.com/mattpocock/skills), sous licence MIT. Chaque dossier concerné contient la licence.
+- The five skills of the chain reuse parts of [mattpocock/skills](https://github.com/mattpocock/skills), under the MIT licence. Each folder concerned contains the licence.
