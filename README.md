@@ -134,39 +134,43 @@ Ces vues aident à voir. Un défaut entre dans le rapport seulement si une loi o
 
 Chaque loi est un skill séparé. Tu peux l'appeler seule, pendant que tu dessines un écran : `/fitts-law`, par exemple.
 
-| Skill | La question qu'il pose |
-| --- | --- |
-| [`hicks-law`](skills/hicks-law/SKILL.md) | Y a-t-il une seule action principale par écran ? |
-| [`millers-law`](skills/millers-law/SKILL.md) | L'utilisateur doit-il retenir quelque chose d'une étape à l'autre ? |
-| [`teslers-law`](skills/teslers-law/SKILL.md) | Le système peut-il faire ce travail à sa place ? |
-| [`grouping`](skills/grouping/SKILL.md) | Chaque texte et chaque bouton est-il plus près de ce qu'il concerne ? |
-| [`von-restorff`](skills/von-restorff/SKILL.md) | Est-ce le bon élément qui ressort ? |
-| [`aesthetic-usability`](skills/aesthetic-usability/SKILL.md) | Les espaces, les tailles et les couleurs suivent-ils une règle ? |
-| [`serial-position`](skills/serial-position/SKILL.md) | L'élément utile est-il le premier ou le dernier de la liste ? |
-| [`fitts-law`](skills/fitts-law/SKILL.md) | Les zones à toucher sont-elles assez grandes et bien séparées ? |
-| [`doherty-threshold`](skills/doherty-threshold/SKILL.md) | Chaque action répond-elle tout de suite, même si le réseau est lent ? |
-| [`jakobs-law`](skills/jakobs-law/SKILL.md) | Le site marche-t-il comme ceux que l'utilisateur connaît ? |
-| [`goal-gradient`](skills/goal-gradient/SKILL.md) | L'utilisateur voit-il ce qui est fait et ce qui reste ? |
-| [`peak-end-rule`](skills/peak-end-rule/SKILL.md) | La fin confirme-t-elle le résultat et donne-t-elle la suite ? |
-| [`postels-law`](skills/postels-law/SKILL.md) | Le champ accepte-t-il les façons normales d'écrire une valeur ? |
+<p align="center">
+  <a href="skills/hicks-law/SKILL.md"><img src="docs/images/loi-hicks.webp" alt="hicks-law : Une seule action principale par écran ?" width="49%"></a>
+  <a href="skills/millers-law/SKILL.md"><img src="docs/images/loi-millers.webp" alt="millers-law : Faut-il retenir quelque chose d’une étape à l’autre ?" width="49%"></a>
+  <a href="skills/teslers-law/SKILL.md"><img src="docs/images/loi-teslers.webp" alt="teslers-law : Le système peut-il faire ce travail à sa place ?" width="49%"></a>
+  <a href="skills/grouping/SKILL.md"><img src="docs/images/loi-grouping.webp" alt="grouping : Voit-on tout de suite ce qui va ensemble ?" width="49%"></a>
+  <a href="skills/von-restorff/SKILL.md"><img src="docs/images/loi-restorff.webp" alt="von-restorff : Est-ce le bon élément qui ressort ?" width="49%"></a>
+  <a href="skills/aesthetic-usability/SKILL.md"><img src="docs/images/loi-aesthetic.webp" alt="aesthetic-usability : Espaces, tailles et couleurs suivent-ils une règle ?" width="49%"></a>
+  <a href="skills/serial-position/SKILL.md"><img src="docs/images/loi-serial.webp" alt="serial-position : L’élément utile est-il premier ou dernier ?" width="49%"></a>
+  <a href="skills/fitts-law/SKILL.md"><img src="docs/images/loi-fitts.webp" alt="fitts-law : Les zones à toucher sont-elles assez grandes ?" width="49%"></a>
+  <a href="skills/doherty-threshold/SKILL.md"><img src="docs/images/loi-doherty.webp" alt="doherty-threshold : Chaque action répond-elle tout de suite ?" width="49%"></a>
+  <a href="skills/jakobs-law/SKILL.md"><img src="docs/images/loi-jakobs.webp" alt="jakobs-law : Le site marche-t-il comme ceux qu’on connaît ?" width="49%"></a>
+  <a href="skills/goal-gradient/SKILL.md"><img src="docs/images/loi-goal.webp" alt="goal-gradient : Voit-on ce qui est fait et ce qui reste ?" width="49%"></a>
+  <a href="skills/peak-end-rule/SKILL.md"><img src="docs/images/loi-peak.webp" alt="peak-end-rule : La fin confirme-t-elle le résultat ?" width="49%"></a>
+  <a href="skills/postels-law/SKILL.md"><img src="docs/images/loi-postels.webp" alt="postels-law : Le champ accepte-t-il les façons normales d’écrire ?" width="49%"></a>
+  <a href="skills/ux-laws-review/ACCESS.md"><img src="docs/images/loi-acces.webp" alt="accessibilité : Le clavier, le contraste et les petits écrans marchent-ils ?" width="49%"></a>
+</p>
 
 Chaque skill contient des règles, un **test** à passer et les pièges connus. Un fichier `EVIDENCE.md` donne les sources et dit quand la preuve est faible.
 
-L'accessibilité n'appartient à aucune loi. Elle a [sa propre liste](skills/ux-laws-review/ACCESS.md) : clavier, contraste, largeur de 320 px, et couleur jamais seule à porter un sens.
+L'accessibilité n'est pas une loi, mais la review la teste toujours, avec [sa propre liste](skills/ux-laws-review/ACCESS.md). Clique sur une carte pour lire le skill.
 
 ## Les 18 skills
 
 Aux 13 lois s'ajoutent les cinq skills de la chaîne :
 
-| Skill | Rôle | Qui le lance |
-| --- | --- | --- |
-| [`setup-ux-laws-review`](skills/setup-ux-laws-review/SKILL.md) | Règle le projet | Toi |
-| [`ux-laws-review`](skills/ux-laws-review/SKILL.md) | Teste le site et fait le rapport | Toi, ou l'agent |
-| [`ux-to-spec`](skills/ux-to-spec/SKILL.md) | Écrit la spec des défauts à corriger | L'agent |
-| [`ux-to-tickets`](skills/ux-to-tickets/SKILL.md) | Découpe la spec en tickets | L'agent, avec ton accord |
-| [`ux-implement-spec`](skills/ux-implement-spec/SKILL.md) | Construit les tickets et relance la review | Toi |
+<p align="center"><a href="skills/ux-laws-review/SKILL.md"><img src="docs/images/skill-review.webp" alt="ux-laws-review : teste le site et fait le rapport. C’est le skill principal." width="100%"></a></p>
+
+<p align="center">
+  <a href="skills/setup-ux-laws-review/SKILL.md"><img src="docs/images/skill-setup.webp" alt="setup-ux-laws-review : Règle le projet. Tu le lances une fois." width="49%"></a>
+  <a href="skills/ux-to-spec/SKILL.md"><img src="docs/images/skill-spec.webp" alt="ux-to-spec : L’agent écrit la spec des défauts à corriger." width="49%"></a>
+  <a href="skills/ux-to-tickets/SKILL.md"><img src="docs/images/skill-tickets.webp" alt="ux-to-tickets : L’agent découpe la spec en tickets, avec ton accord." width="49%"></a>
+  <a href="skills/ux-implement-spec/SKILL.md"><img src="docs/images/skill-implement.webp" alt="ux-implement-spec : Construit les tickets, puis relance la review. Tu le lances." width="49%"></a>
+</p>
 
 ## Questions fréquentes
+
+<p align="center"><img src="docs/images/faq.webp" alt="Une personne et un robot se parlent" width="100%"></p>
 
 <details>
 <summary><b>Où sont les fichiers de la review ?</b></summary>
@@ -215,6 +219,8 @@ Si tu utilises un clone relié à ton dossier de skills, lance `git pull` dans c
 </details>
 
 ## Limites
+
+<p align="center"><img src="docs/images/limites.webp" alt="Un groupe de vrais utilisateurs" width="100%"></p>
 
 - Les lois trouvent des défauts probables. Elles ne remplacent pas un test avec de vrais utilisateurs.
 - La chaîne a été testée sur une page d'exemple, jusqu'aux tickets. `/ux-implement-spec` n'a pas encore été testé sur un projet.
