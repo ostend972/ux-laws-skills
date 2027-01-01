@@ -1,0 +1,3 @@
+# Evidence: Grouping
+
+Robust on simple drawings. Common region can overcome proximity and similarity ([Palmer 1992](https://pubmed.ncbi.nlm.nih.gov/1516361/)). Common colour groups strongly, common shape weakly ([Quinlan & Wilton 1998](https://pubmed.ncbi.nlm.nih.gov/9797920/)), but colour loses its lead when the shapes are as easy to tell apart ([Callaghan 1989](https://link.springer.com/content/pdf/10.3758/BF03204984.pdf)). Which cue wins in a full interface is a default, not a law. [Scholarpedia](http://www.scholarpedia.org/article/Gestalt_principles), [common region](https://www.nngroup.com/articles/common-region/), [proximity](https://www.nngroup.com/articles/gestalt-proximity/)

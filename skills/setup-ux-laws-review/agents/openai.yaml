@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup UX Laws Review"
+  short_description: "Configure a repo for the UX laws review"
+policy:
+  allow_implicit_invocation: false

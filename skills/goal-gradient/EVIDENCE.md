@@ -1,0 +1,3 @@
+# Evidence: Goal-Gradient Effect
+
+Café customers bought 20% faster near the reward, and a 12-stamp card with 2 pre-filled beat a 10-stamp card (12.7 days against 15.6). Forms are another matter: across 18 survey experiments, a steady progress bar did not reduce drop-off, and across 7 a bar that started slowly raised the odds of it by 56%. Surveys under 5 minutes were not tested. Shorten the flow first; the bar informs, it does not retain. Opening with a quick step is an inference from the slow-start result. [Villar et al.](https://research.google/pubs/where-am-i-a-meta-analysis-of-experiments-on-the-effects-of-progress-indicators-for-web-surveys/), [Kivetz et al.](http://home.uchicago.edu/ourminsky/Goal-Gradient_Illusionary_Goal_Progress.pdf)

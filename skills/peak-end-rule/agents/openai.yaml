@@ -1,0 +1,3 @@
+interface:
+  display_name: "Peak-End Rule"
+  short_description: "Repair the worst moment, design the last one"

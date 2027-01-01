@@ -1,0 +1,3 @@
+interface:
+  display_name: "Postel's Law"
+  short_description: "Accept varied input, store one strict value"

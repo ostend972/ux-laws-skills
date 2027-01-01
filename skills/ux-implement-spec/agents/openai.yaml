@@ -1,0 +1,5 @@
+interface:
+  display_name: "UX Implement Spec"
+  short_description: "Implement a UX spec and review it again"
+policy:
+  allow_implicit_invocation: false

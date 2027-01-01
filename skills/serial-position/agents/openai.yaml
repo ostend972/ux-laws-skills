@@ -1,0 +1,3 @@
+interface:
+  display_name: "Serial-Position Effect"
+  short_description: "Put what matters first or last"

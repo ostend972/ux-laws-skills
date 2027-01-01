@@ -1,0 +1,3 @@
+interface:
+  display_name: "Miller's Law"
+  short_description: "Chunk content and spare the user's memory"

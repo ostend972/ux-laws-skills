@@ -1,0 +1,3 @@
+interface:
+  display_name: "Goal-Gradient Effect"
+  short_description: "Show true progress toward the goal"

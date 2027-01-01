@@ -1,0 +1,3 @@
+interface:
+  display_name: "UX To Spec"
+  short_description: "Turn a UX laws review into a spec"
