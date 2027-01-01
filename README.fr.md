@@ -17,7 +17,7 @@ Ces skills donnent à un agent IA (Claude Code, Codex et d'autres) une méthode 
 
 ## Démarrer
 
-**1. Installe les skills.** Le dépôt est privé : ta machine doit avoir accès à GitHub.
+**1. Installe les skills.**
 
 ```bash
 npx skills@latest add ostend972/ux-laws-skills -g
@@ -231,3 +231,5 @@ Si tu utilises un clone relié à ton dossier de skills, lance `git pull` dans c
 ## Crédits
 
 - Les cinq skills de la chaîne reprennent des parties de [mattpocock/skills](https://github.com/mattpocock/skills), sous licence MIT. Chaque dossier concerné contient la licence.
+
+Le reste est sous [licence MIT](LICENSE).

@@ -17,7 +17,7 @@ These skills give an AI agent (Claude Code, Codex and others) a method to **revi
 
 ## Get started
 
-**1. Install the skills.** The repository is private: your machine needs access to it on GitHub.
+**1. Install the skills.**
 
 ```bash
 npx skills@latest add ostend972/ux-laws-skills -g
@@ -233,3 +233,5 @@ If you use a clone linked to your skills folder, run `git pull` in that clone.
 ## Credits
 
 - The five skills of the chain reuse parts of [mattpocock/skills](https://github.com/mattpocock/skills), under the MIT licence. Each folder concerned contains the licence.
+
+Everything else is under the [MIT licence](LICENSE).
