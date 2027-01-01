@@ -91,6 +91,17 @@ La review **ne modifie pas ton code**. Seul `/ux-implement-spec` le modifie, sur
 
 Il propose une réponse quand il peut la trouver dans le code. Il écrit le résultat dans `docs/agents/`, que tu peux modifier à la main.
 
+### Rapide ou complète
+
+| | Rapide (par défaut) | Complète |
+| --- | --- | --- |
+| **Quand** | Pendant la construction | Avant une mise en ligne |
+| **Comment** | `/ux-laws-review` | `/ux-laws-review complète` |
+| **Défauts** | Tout ce qui bloque, trompe ou ralentit. La finition tient en une ligne par défaut | Tout, finition comprise |
+| **Images « après »** | Le premier lot | Niveaux 1 à 3 |
+
+Un script ouvre d'abord chaque page une seule fois. Il mesure les tailles, les contrastes, le focus du clavier, le chargement et ce qui bouge tout seul. Les cinq agents travaillent ensuite à partir de ces mesures. Le script a besoin de [Playwright](https://playwright.dev) : `npm i -g @playwright/cli`.
+
 ### Les cinq agents
 
 <p align="center"><img src="docs/images/agents.webp" alt="Cinq bustes : Choix, Mise en page, Actions, Parcours, Saisie et accès" width="100%"></p>
@@ -208,7 +219,7 @@ Oui. La review s'arrête alors au rapport, sans spec ni tickets.
 <details>
 <summary><b>Combien coûte une review ?</b></summary>
 
-Cinq agents consomment beaucoup. Le test sur une petite page de quatre écrans a utilisé environ 640 000 tokens. Sur une vraie page d'accueil bien remplie, la review a pris environ 90 minutes et a écrit environ 750 000 tokens, avant les limites sur les captures et les dessins. L'agent t'annonce la taille avant de commencer. Pour dépenser moins, choisis une page ou un parcours.
+Sur une vraie page d'accueil bien remplie, une review rapide a pris environ 10 minutes, deux fois de suite, et a écrit environ 90 000 tokens. La première version prenait environ 90 minutes et 750 000 tokens sur la même page, et la review rapide a retrouvé tous ses défauts graves. Une review complète dure plus longtemps : elle n'a pas été chronométrée depuis. L'agent t'annonce la taille avant de commencer. Pour dépenser moins, choisis une page ou un parcours.
 
 </details>
 

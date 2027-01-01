@@ -91,6 +91,17 @@ The review **does not change your code**. Only `/ux-implement-spec` changes it, 
 
 It suggests an answer when it can find one in the code. It writes the result in `docs/agents/`, which you can edit by hand.
 
+### Quick or full
+
+| | Quick (default) | Full |
+| --- | --- | --- |
+| **When** | While you build | Before a release |
+| **How to ask** | `/ux-laws-review` | `/ux-laws-review full` |
+| **Faults** | Everything that blocks, deceives or slows. Polish gets one line each | Everything, polish included |
+| **"After" pictures** | The first batch | Levels 1 to 3 |
+
+A script first opens each page once. It measures sizes, contrasts, keyboard focus, loading and what moves by itself. The five agents then work from these measures. The script needs [Playwright](https://playwright.dev): `npm i -g @playwright/cli`.
+
 ### The five agents
 
 <p align="center"><img src="docs/images/en/agents.webp" alt="Five busts: Choices, Layout, Actions, Journey, Input and access" width="100%"></p>
@@ -210,7 +221,7 @@ Yes. The review then stops at the report, with no spec or tickets.
 <details>
 <summary><b>How much does a review cost?</b></summary>
 
-Five agents use a lot. The test on a small page with four screens used about 640,000 tokens. On a rich real home page, the review took about 90 minutes and wrote about 750,000 tokens, before the limits on screenshots and drawings existed. The agent tells you the size before it starts. To spend less, choose one page or one flow.
+On a rich real home page, a quick review took about 10 minutes, twice in a row, and wrote about 90,000 tokens. The first version took about 90 minutes and 750,000 tokens on the same page, and the quick review still found all of its serious faults. A full review takes longer: it has not been timed since. The agent tells you the size before it starts. To spend less, choose one page or one flow.
 
 </details>
 

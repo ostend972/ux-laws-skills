@@ -44,7 +44,7 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 7. Once all tickets are complete, call the Skill tool with `code-review` on the integration branch. Fix all issues raised by the code review in a single fresh **implementer subagent**.
 
-8. Call the Skill tool with `ux-laws-review` on the integration branch, with the flows or page the spec covers as its scope, up to its report. Compare it with the first report: every entry the tickets settle must be gone. Fix the ones that remain, and the new ones the fixes caused, in one fresh **implementer subagent**, then observe those entries again. After that one round, report what still fails to the user and let them decide.
+8. Call the Skill tool with `ux-laws-review` on the integration branch, with the flows or page the spec covers as its scope, in the mode of the first report, up to its report. Compare it with the first report: every entry the tickets settle must be gone. Fix the ones that remain, and the new ones the fixes caused, in one fresh **implementer subagent**, then observe those entries again. After that one round, report what still fails to the user and let them decide.
 
 9. If a draft PR exists, mark it ready for review. Otherwise, resolve each ticket the way the issue tracker closes work, and report the integration branch. Leave a ticket open when its entry still fails. Show the user the new `report.html`, with the number of entries before and after. Merging the integration branch is the user's decision.
 
